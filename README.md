@@ -1,11 +1,9 @@
-# extractor-datos-dinamicos
-Extractor de datos web dinámicos (JavaScript) con Python, Playwright y exportación limpia a Excel.
 # Extractor de Datos Dinámicos (JavaScript)
 
 Script de automatización en Python y Playwright que navega por sitios web dinámicos (renderizados con JavaScript), extrae información paginada y genera un reporte limpio en Excel.
 
 ## Resultado Final (Vista previa en Excel)
-[Uploading extraccion_dinamica.xlsx…]()
+![Uploading resultado-extraccion.png…]()
 
 
 ## ¿Qué problema resuelve?
