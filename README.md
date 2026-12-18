@@ -3,7 +3,7 @@
 Script de automatización en Python y Playwright que navega por sitios web dinámicos (renderizados con JavaScript), extrae información paginada y genera un reporte limpio en Excel.
 
 ## Resultado Final (Vista previa en Excel)
-![Uploading resultado-extraccion.png…]()
+<img width="980" height="748" alt="resultado-extraccion" src="https://github.com/user-attachments/assets/ddc164b0-3448-4cf8-8be3-7a0822c8eb96" />
 
 
 ## ¿Qué problema resuelve?
